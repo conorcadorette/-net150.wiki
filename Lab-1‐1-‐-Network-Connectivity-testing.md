@@ -21,9 +21,11 @@ In this lab, I learned various commands that are used in order to verify the con
 3. Ping the IP address of the person to your right or left. How are the results different from pinging Google?
 
 This is different from pinging Google as it was considerably faster. This is most likely because Calisto was significantly closer to me (on the same network) as opposed to a server disconnected from me.
+
 4. How many hops were there between you and google? What are the names of the routers? (1 Point)
 
 There were 25 hops between me and Google, the names of the routers included [tge-0-0-0-30-0.1082.core1.alba.net.internet2.edu](http://tge-0-0-0-30-0.1082.core1.alba.net.internet2.edu/), [fourhundredge-0-0-0-4.4079.core1.newy32aoa.net.internet2.edu](http://fourhundredge-0-0-0-4.4079.core1.newy32aoa.net.internet2.edu/), [fourhundredge-0-0-0-2.4079.core1.ashb.net.internet2.edu](http://fourhundredge-0-0-0-4.4079.core1.newy32aoa.net.internet2.edu/), and [bi-in-f138.1e100.net](http://bi-in-f138.1e100.net/) for named routers.
+
 5. How many IP addresses are assigned to [bing.com](http://bing.com/)?
 
 There were 5 addresses attached to [bing.com](http://bing.com/), with 4 being non-authoritative.
