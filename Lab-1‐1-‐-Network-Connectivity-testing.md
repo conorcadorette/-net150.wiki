@@ -8,8 +8,7 @@ In this lab, I learned various commands that are used in order to verify the con
 * nslookup - Discovers the Domain Name for any record such as google.com
 
 ## Problems and troubleshooting
-* The virtual machine was slow, the solution was to allocate more memory to the device so it could function properly.
-* Search menu didn't appear, I didn't have the time to successfully fix this issue and I intend on solving it next class period.
+* The virtual machine was slow, the solution was to allocate more memory and processors to the device so it could function at a usable level.
 
 ## Questions
 1.  Fill in the following information for your Ethernet Adapter (1 point)
