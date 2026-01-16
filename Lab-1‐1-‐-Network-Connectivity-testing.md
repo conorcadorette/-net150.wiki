@@ -15,7 +15,6 @@ In this lab, I learned various commands that are used in order to verify the con
 * IPv4 Address - The IP is 192.168.1.85
 * Subnet Mask - The subnet mask is 255.255.255.0
 * Default Gateway - The default gateway is 192.168.1.250
- Run the command ipconfig /all. Fill in the following information: (1 point)
 2. Run the command ipconfig /all. Fill in the following information: (1 point)
 * Physical Address (of your active port) - The physical address of the active port is 08-00-27-9A-81-87
 * DNS Servers - The DNS servers of the active port is 192.168.4.4, 192.168.4.5, and 192.168.4.3.
