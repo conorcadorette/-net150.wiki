@@ -1,9 +1,9 @@
 ## Summary
 In this lab, I learned (or relearned rather) how to use the network diagramming software Cisco Packet Tracer. I was able to see how it can represent a small network using its various devices and configuration windows.
 ## Commands
-ping - Allows a user to ping another user on the same network.
+* ping - Allows a user to ping another user on the same network.
 ## Tools
-Command Prompt - Used to do a variety of functions on the computer using a command line interface (CLI).
+* Command Prompt - Used to do a variety of functions on the computer using a command line interface (CLI).
 ## Problems and troubleshooting
 * I was initially unable to sign up using the Skills for All embedded in Packet Tracer as nations and states weren't showing up, using the link provided in the Lab's Canvas assignment seemed to work.
 ## Questions
