@@ -3,7 +3,7 @@
 ## Commands
 * ip addr - The equivalent of ipconfig on Linux devices, provides crucial network information for a Linux machine.
 * ping - Allows a user to ping another user on the same network.
-> * -c - Stops after a certain number in Linux.
+  * -c - Stops after a certain number in Linux.
 * ip route show - Displays information about the default gateway such as the IP.
 * clear - Empties out the Linux terminal cache.
 ## Tools
