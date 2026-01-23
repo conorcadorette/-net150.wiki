@@ -1,5 +1,5 @@
 ## Summary
-
+In this lab, I learned the basic utility of the packet capturing software Wireshark. Namely relating to discovering the MAC addresses of the entities I pinged using the terminal. This allowed me to understand the basics of packet capturing and the basics of MAC addresses.
 ## Commands
 * ip addr - The equivalent of ipconfig on Linux devices, provides crucial network information for a Linux machine.
 * ping - Allows a user to ping another user on the same network.
@@ -9,7 +9,7 @@
 ## Tools
 * Wireshark - Packet capturing software which is open source and provides crucial information for networking engineers.
 ## Problems and troubleshooting
-
+No problems on my end thus no troubleshooting necessary for me.
 ## Questions
 1. What is a MAC address and what are its components?
 * A MAC address is a physical address stored in the NIC card which gives important details about the card manufacturer. The first three segments are the OUI which indicates who the manufacturer was. Whereas the other segments indicate the specific card which is being used (i.e. whose computer the card is attached to)
