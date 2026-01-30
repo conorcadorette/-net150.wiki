@@ -1,5 +1,5 @@
 ## Summary
-In this lab, I learned how to capture the packets being sent to and from my PC through pings using the ICMP protocol filtering in Wireshark. Through this, I learned that the MAC addresses in Wireshark are only reliable within a local area network and therefore cannot be relied upon for larger-scale networks.
+In this lab, I learned how to capture the packets being sent to and from my PC through pings using the ICMP protocol filtering in Wireshark. Through this, I learned that the MAC addresses in Wireshark are only reliable within a local area network if being ran on a workstation and therefore cannot be relied upon for larger-scale networks.
 ## Commands
 * ping - Allows a user to ping another user on the same network.
   * -c - Stops after a certain number in Linux.
