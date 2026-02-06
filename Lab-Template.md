@@ -1,8 +1,6 @@
 ## Summary
 
-## Commands
-
-## Tools
+## Commands, Tools, and Concepts
 
 ## Problems and troubleshooting
 
