@@ -1,6 +1,6 @@
 ## Summary
 In this lab, I was able to learn how to utilize ARP packets in order to determine how a PC sends data to frequently accessed destinations, such as the default gateway or commonly used websites.
-## Commands
+## Commands, Tools, and Concepts
 * arp - Displays the cache of the ARP table.
   * -a - Displays all values in the ARP table.
   * -d - Deletes the ARP cache 
@@ -8,7 +8,6 @@ In this lab, I was able to learn how to utilize ARP packets in order to determin
     * "netsh interface ip delete arpcache" also performs the same task albeit on Windows
 * ping - Allows a user to ping another user on the same network.
   * -c - Stops after a certain number in Linux.
-## Tools
 * Wireshark - Packet capturing software which is open source and provides crucial information for networking engineers.
 ## Problems and troubleshooting
 * arp -d didn't work, used an alternate command and it functioned properly.
