@@ -1,7 +1,7 @@
 ## Summary
 In this lab, I learned various commands that are used in order to verify the connection between multiple computers that are connected in some way either through the internet or other more local networks. 
 
-## Commands
+## Commands, Tools, and Concepts
 * ipconfig - Displays the IP configuration data for the computer
 * ping - Allows a computer to check to see if a computer is there
 * tracert - Traces a route to a destination address (i.e. google.com)
