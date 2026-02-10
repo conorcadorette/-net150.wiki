@@ -1,5 +1,5 @@
 ## Summary
-
+Throughout this lab I learned the basics of configuring routers within a network and how it can be used in conjunction with a switch to properly subnet a network.
 ## Commands, Tools, and Concepts
 * Cisco Packet Tracer - In-depth software used for simulating networks developed by Cisco. Contains many types of networking tools and can accurately simulate a network.
 * Subnetting - Dividing a network into multiple subnetworks in order to make traffic flow easier. This is typically done via subnet masks.
