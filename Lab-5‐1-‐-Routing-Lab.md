@@ -5,7 +5,7 @@ Throughout this lab I learned the basics of configuring routers within a network
 * Subnetting - Dividing a network into multiple subnetworks in order to make traffic flow easier. This is typically done via subnet masks.
 * show ip route - Shows the IP routing table on a router including all switches or other network devices directly attached.
 * netstat - Lists all local connections (i.e. devices directly connected to the PC).
-  * -r - Addendum that allows a PC to do the same thing as "show ip route" on routers.
+  * -r - Addendum that allows a PC to perform the same task as "show ip route" on routers.
 ## Problems and troubleshooting
 * The "show ip route" command didn't work on PC, this was because it was meant to be "netstat -r".
 ## Questions
