@@ -3,8 +3,11 @@
 ## Commands, Tools, and Concepts
 * Cisco Packet Tracer - In-depth software used for simulating networks developed by Cisco. Contains many types of networking tools and can accurately simulate a network.
 * Subnetting - Dividing a network into multiple subnetworks in order to make traffic flow easier. This is typically done via subnet masks.
-
+* show ip route - Shows the IP routing table on a router including all switches or other network devices directly attached.
+* netstat - Lists all local connections (i.e. devices directly connected to the PC).
+  * -r - Addendum that allows a PC to do the same thing as "show ip route" on routers.
 ## Problems and troubleshooting
-
+* The "show ip route" command didn't work on PC, this was because it was meant to be "netstat -r".
 ## Questions
 1. How did you connect to a router?
+I connected to a router utilizing copper cables and configuration of each of the devices on the network that allowed me to connect. Firstly, I configured the router by setting each of the switches' ports to a certain IP network (192.168.1.1, 192.168.2.1, 192.168.3.1), following this, I applied each of the computer's an IP address within the designated subnet (192.168.1.2, etc). Following this, all PCs on the network were connected to the router.
