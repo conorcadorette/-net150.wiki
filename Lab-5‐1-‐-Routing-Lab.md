@@ -10,4 +10,4 @@
 * The "show ip route" command didn't work on PC, this was because it was meant to be "netstat -r".
 ## Questions
 1. How did you connect to a router?
-I connected to a router utilizing copper cables and configuration of each of the devices on the network that allowed me to connect. Firstly, I configured the router by setting each of the switches' ports to a certain IP network (192.168.1.1, 192.168.2.1, 192.168.3.1), following this, I applied each of the computer's an IP address within the designated subnet (192.168.1.2, etc). Following this, all PCs on the network were connected to the router.
+* I connected to a router utilizing copper cables and configuration of each of the devices on the network that allowed me to connect. Firstly, I configured the router by setting each of the switches' ports to a certain IP network (192.168.1.1, 192.168.2.1, 192.168.3.1), following this, I applied each of the computer's an IP address within the designated subnet (192.168.1.2, etc). Following this, all PCs on the network were connected to the router.
