@@ -1,5 +1,5 @@
 ## Summary
-Throughout this lab I learned the basics of configuring routers within a network and how it can be used in conjunction with a switch to properly subnet a network. Through this, I was able to further my understanding of how routers work within a network and why they are an important tool to be used within networks.
+Throughout this lab I learned the basics of configuring routers within a network and how it can be used in conjunction with a switch to properly subnet a network. Through this, I was able to further my understanding of how routers work within a network and why they are an important device to be used within networks.
 ## Commands, Tools, and Concepts
 * Cisco Packet Tracer - In-depth software used for simulating networks developed by Cisco. Contains many types of networking tools and can accurately simulate a network.
 * Subnetting - Dividing a network into multiple subnetworks in order to make traffic flow easier. This is typically done via subnet masks.
