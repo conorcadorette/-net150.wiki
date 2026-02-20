@@ -1,5 +1,5 @@
 ## Summary
-
+Throughout this lab I was able to figure out how to properly subnet a network within Packet Tracer through learning how to utilizing different subnet masks to segment the network effectively and pack as many addresses as close to each other as possible. I was also able to learn how to troubleshoot a network for silly little errors such as forgetting default gateways.
 ## Commands, Tools, and Concepts
 * Cisco Packet Tracer - A network modelling software which allows a user to simulate a real network utilizing real life networking devices and concepts.
 ## Problems and troubleshooting
