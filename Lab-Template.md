@@ -4,4 +4,4 @@
 
 ## Problems and troubleshooting
 
-## Questions
+## Prompts and Questions
