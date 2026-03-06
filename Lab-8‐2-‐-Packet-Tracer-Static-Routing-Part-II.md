@@ -4,5 +4,5 @@ Throughout this lab, I was able to learn how to utilize routers on a non-private
 * Static Routing - Connecting routers statically in the respect where the routers have set IP addresses by the network administrator. This works well for smaller networks.
 ## Problems and troubleshooting
 * I accidentally swapped the two addresses within the router on the East Router. I swapped the addresses back and it worked properly.
-## Prompts
+## Prompts and Questions
 All prompts have already been answered.
