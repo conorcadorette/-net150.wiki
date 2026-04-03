@@ -16,7 +16,7 @@ Then I scrolled to the "Network Setup" section where I set the IP Address to "19
 
  <img width="678" height="246" alt="{1DA812DA-741A-4F1A-82F9-E06837FA7AC6}" src="https://github.com/user-attachments/assets/dd0c3264-ffbf-4660-9478-8bc162cf84e7" />
 
-Here, I changed the "Network Mode" to "Wireless-N Only" and changed the SSID to "whateveruwanttocallurnetwork" as I thought it was funny to take that step literally and named my network "whatever you want to call your network", unfortunately this was too long. 
+Here, I changed the "Network Mode" to "Wireless-N Only" and changed the SSID to "whateveruwanttocallurnetwork" as I thought it was funny to take that step literally and named my network "whatever you want to call your network", unfortunately this was too long so I truncated it. 
 
  <img width="824" height="267" alt="{B0268981-D2D9-4878-9C92-DB58ED82C058}" src="https://github.com/user-attachments/assets/c60552d5-2fa0-46e5-900c-c2adee01eed6" />
 
