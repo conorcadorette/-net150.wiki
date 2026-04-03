@@ -1,8 +1,12 @@
 ## Summary
-
+In this lab, I was able to learn how to configure a wireless router in Packet Tracer (and by extension, how to set up a WLAN) and how to connect it to the outside world/external networks. This will allow me to be able to set up wireless networks in the future.
 ## Commands, Tools, and Concepts
 * WLAN - Wireless LANs which use the IEEE 802.11 standard to connect devices wirelessly to a local area network.
 * IEEE 802.11 - Standard for wireless network/Wi-Fi connections.
+* DHCP - Dynamic Host Configuration Protocol, assigns an IP address to a host machine.
+* WPA2 - Wireless encryption protocol which uses AES.
 ## Problems and troubleshooting
-
+* Part of the table was missing, the professor re-added this part of the table allowing the lab to be continued.
 ## Prompts and Questions
+1. Document your work in your Tech Journal taking meticulous notes of the steps you take during the implementation of this lab.
+* The first part of this is to navigate to the GUI of the Wireless Router, once here, I converted the Internet Connection type to "Static IP" and set "Internet IP Address" to "192.168.1.100", Subnet Mask to "255.255.255.0", Default Gateway to "192.168.1.1", and kept DNS 1 unfilled. Then I scrolled to the "Network Setup" section where I set the IP Address to "192.168.0.100" and the Subnet Mask to "255.255.255.0". Then, I enabled the DHCP server in the DHCP server settings and switched over to the "Wireless" tab at the top. Here, I changed the "Network Mode" to "Wireless-N Only" and changed the SSID to "whateveruwanttocallurnetwork" as I thought it was funny to take that step seriously. After this, I navigated to the "Wireless Security" subtab, switched Security Mode to WPA2 Personal and set the passphrase before leaving the Wireless Router. Upon leaving the Wireless Router, I then connected the PCs to the network through the following steps: Firstly, I went to the "PC Wireless" application on the PC's desktop, then I went over to "profiles" where I clicked "New", where I set the name to "Wireless Access". Then, I went to the "Advanced Setup" menu in the bottom right where I entered the SSID, clicked next, clicked next again, got to the Wireless Security part, clicked WPA2 Personal, and entered in the passphrase I configured. Upon doing this, I was connected to the wireless network and did the same steps for the other three devices.
