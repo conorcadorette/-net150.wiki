@@ -51,7 +51,7 @@
     * WPA2 - An encryption algorithm which uses AES for wireless networks on the 802.11i standard.
     * DHCP - An automatic assignment protocol which automatically assigns IP addresses to devices in a network.
 
-* **Commands** - 
+* **Commands**
   * Function and appearance of ipconfig and ipconfig /all - Displays the IP configuration data for the computer such as IP and MAC addresses as well as subnet masks.
     * <img width="1140" height="1020" alt="image" src="https://github.com/user-attachments/assets/49ef9e62-8aab-48c3-96cf-de8b58c87884" />
   * Function and appearance of ping - Allows a computer to check to see if a computer is there on the network through the IP address.
@@ -61,28 +61,28 @@
   * Function and appearance of nslookup - Discovers the Domain Name for any record such as google.com
     * <img width="539" height="174" alt="image" src="https://github.com/user-attachments/assets/6189e869-c28a-4de7-9f83-13b4128a53f3" />
 
-* **Protocols** -
-  * ICMP - 
-  * ARP - 
+* **Protocols**
+  * ICMP - A protocol used by network devices in order to communicate crucial messages such as error messages.
+  * ARP - A protocol which maps commonly used IP addresses to MAC addresses on a local network.
   * DHCP - An automatic assignment protocol which automatically assigns IP addresses to devices in a network.
-  * HTTP - 
-  * RIPv2 - 
-  * OSPF - 
+  * HTTP - This is the protocol used for transmitting webpages, HTTPS is the secure variant with encryption as part of it.
+  * RIPv2 - Protocol within dynamic routing wherein routers share routing tables with each other by sending packets with all routes they have stored. This works on networks up to 15 hops before failing.
+  * OSPF - Open Shortest Path First, a dynamic routing protocol which prioritizes the shortest possible route within a dynamic routing scheme. This utilizes something known as a wildcard mask.
   * _IGP vs EGP_
-    * IGP - 
-    * EGP -
+    * IGP - Interior gateway protocol, used for routing within a network
+    * EGP - Exterior gateway protocol, used for routing outside of a network
 
-* **Security** - 
+* **Security** 
   * _CIA foundations_
-    * C
-    * I
-    * A
-  * Firewall
+    * Confidentiality - Ensures that data is kept only to people that should know about the data.
+    * Integrity - Ensures the data is unchanged and is kept in it's original state.
+    * Availability - Ensures the data is available for all users who are meant to access it.
+  * Firewall - A network security system which uses predetermined rules to either allow or block traffic.
   * _IDS vs IPS_
-    * IDS -
-    * IPS -
+    * IDS - Detects any attempted intrusions on the network but doesn't prevent it.
+    * IPS - Prevents any attempted intrusions on the network.
 
-* **Packet Tracer** - 
+* **Packet Tracer** - A network modelling software which allows a user to simulate a real network utilizing real life networking devices and concepts.
   * Connect PCs to switches - 
   * Connect switches to routers - 
   * Connect routers to routers - 
