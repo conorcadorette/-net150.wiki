@@ -14,7 +14,7 @@
     * Identify vendor/manufacturer/OUI and UID of MAC address - The first three octets of the MAC address are the OUI whereas the final three are the UID.
     * What does an IPv4 address look like - An IP address is formatted with 4 sections of 1 decimal bit (0-10). An example is 192.168.1.2.
     * How do you define the network ID and host ID of an IP address - To determine the network ID or host ID of an IP address, a user must look at the subnet mask. Any bit in the subnet mask that is associated with a "1" is part of the network ID, whereas anyone that isn't is the host ID. For example, an IP address with 255.255.0.0 would mean that the first 2 octets are the network ID whereas the final 2 are the host ID.
-    * _Reserved/private IP address ranges
+    * _Reserved/private IP address ranges_
       * 10.0.0.0 - 10.255.255.255 - Large private networks
       * 127.0.0.0 - 127.255.255.255 - Loopback addresses
       * 169.254.0.0 - 169.254.255.255 - DHCP link-local addresses when DHCP fails
