@@ -23,19 +23,26 @@
       * 224.0.0.0 - 239.255.255.255 - Class D
       * 240.0.0.0 - 255.255.255.254 - Class E
       * 255.255.255.255 - Subnets
-    * Subnet mask allocation for hosts/VLSM - VLSM 
+    * Subnet mask allocation for hosts/VLSM - VLSM allows for subnetting by dividing a host ID into bits used as subnetwork IDs. For example, if a network has 16 bits, borrowing 8 bits would allow them to have a /24 CIDR as opposed to a /16 CIDR.
       * Note: try to find a better VLSM table and add it to your Tech Journal
       * <img width="1555" height="925" alt="image" src="https://github.com/user-attachments/assets/bd69d306-b180-4734-aab3-7c756d6e4717" />
-    * Wildcard mask -
+    * Wildcard mask - This is a subnet mask but all 1s are replaced with 0s and vice versa, used for OSPF dynamic routung
 
 * **Switches and Routers**
-  * _Network topologies_ - 
-    
-  * MAC Address Tables -
-  * Routing tables -
-  * Default gateway -
-  * Static vs dynamic routing -
-  * Wireless routing - 
+  * _Network topologies_ - A network topology is how a network is configured in the physical world.
+    * Bus topology - A bus topology means every device in on a linear path.
+    * Ring topology - A ring topology means every device is connected in a ring meaning all traffic goes through every computer.
+    * Star topology - A star topology is the most common topology in modern networking, this involves one central device connected to every other device.
+    * Mesh topology - A mesh topology involves every device being connected to every other individual device within a network.
+  * MAC Address Tables - A MAC address table is a table within switches that maps physical ports.
+    * <img width="334" height="265" alt="image" src="https://github.com/user-attachments/assets/83f60fd5-9748-40ee-929a-f7f4aa65d7d0" />
+  * Routing tables - A routing table is a table which allows for networks disconnected from each other to be able to find devices on the networks. 
+    * <img width="1306" height="818" alt="image" src="https://github.com/user-attachments/assets/cd3ee531-22b8-4048-ba30-f9d38c0e5d33" />
+  * Default gateway - A default gateway is the primary device which all traffic through a network goes through
+  * _Static vs dynamic routing_
+    * Static routing - Static routing is routing done without the help of an automatic routing algorithm.
+    * Dynamic routing - Dynamic routing is routing done with the help of an automatic routing algorithm such as OSPF or RIPv2.
+  * Wireless routing - Wireless routing is routing done with the involvement of wireless routers as opposed to wired routers.
   * VLANs - Virtual LANs, these are separate domains that are connected to the same switch that can't see each other for security reasons. This is especially useful in a company where there are people that need to be on different networks who are on the same floor as others who are on another different network. In other words, if a subdivision needs a private network, VLANs allow only those in that subdivision to access the resources on that network without the need of a second (or third or fourth or so on) switch.
   * _Wireless networking terms_
     * SSID - 
