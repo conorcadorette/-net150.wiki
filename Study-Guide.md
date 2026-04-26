@@ -28,7 +28,7 @@
   * Static vs dynamic routing -
   * Wireless routing - 
   * VLANs - 
-  *_ Wireless networking terms_
+  * _Wireless networking terms_
     * SSID - 
     * Access Point - 
     * Channel - 
@@ -54,9 +54,9 @@
 
 * **Security** - 
   * _CIA foundations_
-    * 
-    * 
-    * 
+    * C
+    * I
+    * A
   * Firewall
   * _IDS vs IPS_
     * IDS -
