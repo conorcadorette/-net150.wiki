@@ -23,8 +23,9 @@
       * 224.0.0.0 - 239.255.255.255 - Class D
       * 240.0.0.0 - 255.255.255.254 - Class E
       * 255.255.255.255 - Subnets
-    * Subnet mask allocation for hosts/VLSM -
+    * Subnet mask allocation for hosts/VLSM - VLSM 
       * Note: try to find a better VLSM table and add it to your Tech Journal
+      * <img width="1555" height="925" alt="image" src="https://github.com/user-attachments/assets/bd69d306-b180-4734-aab3-7c756d6e4717" />
     * Wildcard mask -
 
 * **Switches and Routers**
