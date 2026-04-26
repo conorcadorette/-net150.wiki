@@ -83,14 +83,21 @@
     * IPS - Prevents any attempted intrusions on the network.
 
 * **Packet Tracer** - A network modelling software which allows a user to simulate a real network utilizing real life networking devices and concepts.
-  * Connect PCs to switches - 
-  * Connect switches to routers - 
-  * Connect routers to routers - 
-  * Configure router interfaces (router port enabled, IP address, subnet mask) -
-  * Configure PCs/host devices (IP address, subnet mask, default gateway) -
+  * Connect PCs to switches - To connect a PC to a switch, a user needs to use copper cables.
+  * Connect switches to routers - To connect a switch to a router, a user needs to use copper cables. Then they need to configure the switch within the router itself by clicking on the router and going to the port which the switch is connected to.
+  * Connect routers to routers - To connect a router to a router, a user needs to use copper cables. Then they need to configure the switch within the router itself by clicking on the router and going to the port which the switch is connected to. However, in order to see other network's devices, a router must also have a routing protocol done on it.
+  * Configure router interfaces (router port enabled, IP address, subnet mask) - To configure a router interface, a user must click on the router and then go to the desired port. Once here, the user should be able to configure it based on the options available.
+  * Configure PCs/host devices (IP address, subnet mask, default gateway) - To configure a host device, a user must click on the switch (assuming it is connected to a switch) and then click on their desired port in the configuration menu. Once here, the user should be able to configure it based on the options available.
   * _PDU vs ping_
-    * PDU -
-    * ping - 
-  * Configure switch ports with VLANs (trunk vs access port, assign VLAN number) -
-  * Configure wireless router and join to laptop - 
-  * Troubleshooting methodology and approaches - 
+    * PDU - A user can perform a PDU by clicking on the envelope, clicking on the sender, and then clicking on the recipient. The results will appear in a menu at the bottom of the screen.
+    * ping - A user can perform a ping by entering into a network device, going to the command prompt and then typing "ping XXX.XXX.XXX.XXX" with the Xs being the IP address.
+  * Configure switch ports with VLANs (trunk vs access port, assign VLAN number) - To configure switch ports with VLAN capabilities, a user must go to the switch configuration menus and then go to the desired port, once here the options should appear to the user.
+  * Configure wireless router and join to laptop - A user must navigate to the GUI of the Wireless Router, then configure a static IP, enable DHCP, then go to Basic Wireless Settings and set the SSID, then go to security and set the passphrase. The user must then go to the PC and enter the PC Wireless app, once here a user must click "New" in the profiles section, enter the SSID, click through until they get to Wireless Security, and then connect to the wireless network.
+  * _Troubleshooting methodology and approaches_
+    * The top-down approach - An approach wherein a troubleshooter starts at the top layer of the OSI model and goes down to determine which layer the issue is present on.
+    * The bottom-up approach - An approach wherein a troubleshooter starts at the bottom layer of the OSI model and goes up to determine which layer the issue is present on.
+    * The divide-and-conquer approach - Divides the network into halves or potentially more in order to see where in the network a problem is.
+    * The follow-the-path approach - A method based on the divide-and-conquer method which allows for a linear network's issues to be spotted on the path between two network devices.
+    * The spot-the-differences approach - The approach wherein a troubleshooter sees the differences between the broken configuration and a functional configuration.
+    * The move-the-problem approach - This approach requires the relocation of a network device to see if it solves any problems.
+
