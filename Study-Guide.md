@@ -45,22 +45,26 @@
   * Wireless routing - Wireless routing is routing done with the involvement of wireless routers as opposed to wired routers.
   * VLANs - Virtual LANs, these are separate domains that are connected to the same switch that can't see each other for security reasons. This is especially useful in a company where there are people that need to be on different networks who are on the same floor as others who are on another different network. In other words, if a subdivision needs a private network, VLANs allow only those in that subdivision to access the resources on that network without the need of a second (or third or fourth or so on) switch.
   * _Wireless networking terms_
-    * SSID - 
-    * Access Point - 
-    * Channel - 
-    * WPA2 - 
-    * DHCP - 
+    * SSID - SSID (Service Set Identifier) is an identifying name for a WiFi/wireless network.
+    * Access Point - An access point is a device on LANs that allows for wireless connections to an otherwise wired network.
+    * Channel - A channel is the name for the medium used to transmit data between devices.
+    * WPA2 - An encryption algorithm which uses AES for wireless networks on the 802.11i standard.
+    * DHCP - An automatic assignment protocol which automatically assigns IP addresses to devices in a network.
 
 * **Commands** - 
-  * Function and appearance of ipconfig and ipconfig /all - 
-  * Function and appearance of ping - 
-  * Function and appearance of tracert -
-  * Function and appearance of nslookup - 
+  * Function and appearance of ipconfig and ipconfig /all - Displays the IP configuration data for the computer such as IP and MAC addresses as well as subnet masks.
+    * <img width="1140" height="1020" alt="image" src="https://github.com/user-attachments/assets/49ef9e62-8aab-48c3-96cf-de8b58c87884" />
+  * Function and appearance of ping - Allows a computer to check to see if a computer is there on the network through the IP address.
+    * <img width="801" height="355" alt="image" src="https://github.com/user-attachments/assets/6adf56f0-6780-45e8-a73f-708a6e676c67" />
+  * Function and appearance of tracert - Traces a route to a destination address (i.e. google.com) with a default maximum of 30 hops.
+    * <img width="1523" height="486" alt="image" src="https://github.com/user-attachments/assets/b8eabe3f-d41c-4d3e-ab12-d970eb32a651" />
+  * Function and appearance of nslookup - Discovers the Domain Name for any record such as google.com
+    * <img width="539" height="174" alt="image" src="https://github.com/user-attachments/assets/6189e869-c28a-4de7-9f83-13b4128a53f3" />
 
 * **Protocols** -
   * ICMP - 
   * ARP - 
-  * DHCP - 
+  * DHCP - An automatic assignment protocol which automatically assigns IP addresses to devices in a network.
   * HTTP - 
   * RIPv2 - 
   * OSPF - 
